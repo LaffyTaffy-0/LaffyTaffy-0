@@ -23,6 +23,9 @@ Wip guelp
 
 <img width="3285" height="1245" alt="Untitled667_20261130201559" src="https://github.com/user-attachments/assets/f8e7e341-d695-4bcf-bb25-2ff469a9f32b" />
 
-$\color{#2C383B}{\text{Test...}}$
+
+<div align="center">
+  $\color{#192224}{\text{To the sun may we find what is special.}}$
+</div>
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&cover_image=false&theme=novatorem&show_offline=false&background_color=3d214f&interchange=true&profanity=true&hide_remaster=false&bar_color=831fad&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&redirect=true)
