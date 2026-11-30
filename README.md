@@ -1,4 +1,4 @@
-Wip guelp
+Might add some stuff when I have time D:
 
 ---
 
@@ -28,6 +28,15 @@ Wip guelp
     <img src="https://readme-typing-svg.demolab.com?font=Monospace&pause=100&color=556469&multiline=true&width=450&height=100&lines=To+the+sun%2C;may+we+find+what+is+special." alt="Typing SVG" />
   </a>
 </p>
+
+<div align="left">
+  <img width="150" height="20" alt="image" src="https://github.com/user-attachments/assets/00843e16-242c-4d79-80aa-bca652ec68d2" /> 
+</div>
+
+<div align="right">
+  <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/d778b504-9583-4fd2-b057-c79651e5a4e5" />
+</div>
+
 
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&cover_image=false&theme=novatorem&show_offline=false&background_color=3d214f&interchange=true&profanity=true&hide_remaster=false&bar_color=831fad&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&redirect=true)
