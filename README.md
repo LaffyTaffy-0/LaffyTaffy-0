@@ -2,6 +2,8 @@ Wip guelp
 
 ---
 
+<img width="1942" height="1333" alt="Untitled665_20261130175557" src="https://github.com/user-attachments/assets/3a9fe575-a145-47eb-8498-f4a99da9b384" />
+
 <div align="left">
   <img src="https://komarev.com/ghpvc/?username=LaffyTaffy-0&base=0&label=Pancakes%20failed%20to%20flip&color=757F82" alt="Petals fallen">
 </div>
