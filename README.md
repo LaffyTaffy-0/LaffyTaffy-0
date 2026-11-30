@@ -23,9 +23,12 @@ Wip guelp
 
 <img width="3285" height="1245" alt="Untitled667_20261130201559" src="https://github.com/user-attachments/assets/f8e7e341-d695-4bcf-bb25-2ff469a9f32b" />
 
+<p align="center">
+  <a href="https://git.io">
+    <img src="https://readme-typing-svg.demolab.com?font=Monospace&pause=100&color=556469&multiline=true&width=450&height=100&lines=To+the+sun%2C;may+we+find+what+is+special." alt="Typing SVG" />
+  </a>
+</p>
 
-<div align="center">
-  $\color{#192224}{\text{To the sun may we find <br> what is special.}}$
-</div>
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&cover_image=false&theme=novatorem&show_offline=false&background_color=3d214f&interchange=true&profanity=true&hide_remaster=false&bar_color=831fad&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&redirect=true)
+
