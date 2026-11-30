@@ -37,7 +37,21 @@ Might add some stuff when I have time D:
   <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/d778b504-9583-4fd2-b057-c79651e5a4e5" />
 </div>
 
+<div align="center">
+  <details>
+<summary>【﻿ｎｏｍｉｎａｔｉｏｎｓ】</summary>
+
+@pt-walk-of-fame's Venom Dough Cookie
+@pt-everypony's Wifies (TSFL)
+
+</details>
+</div>
+
+
 
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&cover_image=false&theme=novatorem&show_offline=false&background_color=3d214f&interchange=true&profanity=true&hide_remaster=false&bar_color=831fad&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&redirect=true)
 
+<div align="center">
+  <details>
+<summary>🅻🅸🅽🅺🆂</summary>
