@@ -2,8 +2,12 @@ Wip guelp
 
 ---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=LaffyTaffy-0&base=0&label=Petals%20fallen&color=e647bb" alt="Petals fallen">
+<div align="left">
+  <img src="https://komarev.com/ghpvc/?username=LaffyTaffy-0&base=0&label=Pancakes%20failed%20to%20flip&color=C5C1A7" alt="Petals fallen">
+</div>
+
+<div align="right">
+  <img width="150" height="20" alt="image" src="https://github.com/user-attachments/assets/796102de-f826-4493-b922-7de3fb3d2329" />
 </div>
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&cover_image=false&theme=novatorem&show_offline=false&background_color=3d214f&interchange=true&profanity=true&hide_remaster=false&bar_color=831fad&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&redirect=true)
