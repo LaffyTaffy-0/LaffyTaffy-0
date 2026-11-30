@@ -14,7 +14,7 @@ Wip guelp
   <details>
 <summary>🅻🅸🅽🅺🆂</summary>
 
-[ｓｔｒａｗ](https://string-theory.straw.page) <br>𖥔<br>  [ａｔａ](https://fishingforafishthatdoesntexist.atabook.org)
+[ｓｔｒａｗ](https://string-theory.straw.page) <br>𖥔<br>  [ａｔａ](https://fishingforafishthatdoesntexist.atabook.org) <br>𖥔<br> [ｐｒｏｎｏｕｎｓ](https://pronouns.cc/@LaffyTaffy-0)
 
 </details>
 </div>
