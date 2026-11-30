@@ -25,7 +25,7 @@ Wip guelp
 
 
 <div align="center">
-  $\color{#192224}{\text{To the sun may we find what is special.}}$
+  $\color{#192224}{\text{To the sun may we find <br> what is special.}}$
 </div>
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&cover_image=false&theme=novatorem&show_offline=false&background_color=3d214f&interchange=true&profanity=true&hide_remaster=false&bar_color=831fad&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&redirect=true)
