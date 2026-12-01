@@ -21,7 +21,7 @@ Might add some stuff when I have time D:
 </details>
 </div>
 
-<img width="3285" height="1245" alt="Untitled667_20261130201559" src="https://github.com/user-attachments/assets/f8e7e341-d695-4bcf-bb25-2ff469a9f32b" />
+<img width="3200" height="1000" alt="Untitled667_20261130201559" src="https://github.com/user-attachments/assets/f8e7e341-d695-4bcf-bb25-2ff469a9f32b" />
 
 <p align="center">
   <a href="https://git.io">
@@ -45,6 +45,11 @@ Might add some stuff when I have time D:
 [@pt-everyone](https:/pt-everyone.github.com)'s Wifies (TSFL)
 
 </details>
+</div>
+
+<div align="center">
+  <img width="200" height="100" alt="Untitled668_20261201183537" src="https://github.com/user-attachments/assets/c9aad45a-2cd5-46ac-9181-f383dc108209" /> <br> <img width="107" height="64" alt="tumblr_a62aee58ae35a4df4265f231d7b4aa9c_3f2ab927_250" src="https://github.com/user-attachments/assets/e7713d7e-e9c0-4b76-a898-fbf890140855" />
+
 </div>
 
 
