@@ -41,7 +41,7 @@ Might add some stuff when I have time D:
   <details>
 <summary>【﻿ｎｏｍｉｎａｔｉｏｎｓ】</summary>
 
-[@pt-walk-of-fame](https//pt-walk-of-fame.github.com)'s Venom Dough Cookie <br>
+[@pt-walk-of-fame](https//pt-walk-of-fame.github.com) , [pt-heavyfickin](https:pt-heavyfickin.github.com)'s Venom Dough Cookie <br>
 [@pt-everyone](https:/pt-everyone.github.com)'s Wifies (TSFL)
 
 </details>
