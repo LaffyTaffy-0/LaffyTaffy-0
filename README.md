@@ -42,7 +42,9 @@ Might add some stuff when I have time D:
 <summary>【﻿ｎｏｍｉｎａｔｉｏｎｓ】</summary>
 
 [@pt-walk-of-fame](https//pt-walk-of-fame.github.com) , [pt-heavyfickin](https:pt-heavyfickin.github.com)'s Venom Dough Cookie <br>
-[@pt-everyone](https:/pt-everyone.github.com)'s Wifies (TSFL)
+[@pt-everyone](https://pt-everyone.github.com)'s Wifies (TSFL) <br>
+[@pt-of-christmas](https://PT-OF-CHRISTMAS.github.com)'s nice list <img width="20" height="20" alt="Untitled681_20261208070948" src="https://github.com/user-attachments/assets/4ec93445-bd44-4875-b76d-6d413ae3a322" />
+
 
 </details>
 </div>
