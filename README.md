@@ -1,8 +1,21 @@
+
 Might add some stuff when I have time D:
 
 ---
 
 <img width="1942" height="1333" alt="Untitled665_20261130175557" src="https://github.com/user-attachments/assets/3a9fe575-a145-47eb-8498-f4a99da9b384" />
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=667473B4&center=true&multiline=true&repeat=false&width=435&height=100&lines=My+waxen+eyes;.+.+.;My+stone+disguise)](https://git.io/typing-svg)
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=2000&color=9AC654B4&center=true&multiline=true&repeat=false&width=435&height=100&lines=Melt+in+the+sun;.+.+.;Melt+in+the+sun)](https://git.io/typing-svg)
+
+<div align="center">
+  <img width="100" height="100" alt="Spyglass_(item)_JE3_BE1" src="https://github.com/user-attachments/assets/a13b3873-a73f-49a4-b314-510cc5ab927a" />
+</div>
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=10000&color=667473B4&center=true&multiline=true&repeat=false&width=435&height=100&lines=My+amber+venom;Can't+poison+anyone;.+.+.)](https://git.io/typing-svg)
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=11000&color=9AC654B4&center=true&multiline=true&repeat=false&width=435&height=100&lines=.+.+.;Melt+in+the+sun)](https://git.io/typing-svg)
 
 <div align="left">
   <img src="https://komarev.com/ghpvc/?username=LaffyTaffy-0&base=0&label=Pancakes%20failed%20to%20flip&color=757F82" alt="Petals fallen">
@@ -22,12 +35,6 @@ Might add some stuff when I have time D:
 </div>
 
 <img width="3200" height="1000" alt="Untitled667_20261130201559" src="https://github.com/user-attachments/assets/f8e7e341-d695-4bcf-bb25-2ff469a9f32b" />
-
-<p align="center">
-  <a href="https://git.io">
-    <img src="https://readme-typing-svg.demolab.com?font=Monospace&pause=100&color=556469&multiline=true&width=450&height=100&lines=To+the+sun%2C;may+we+find+what+is+special." alt="Typing SVG" />
-  </a>
-</p>
 
 <div align="left">
   <img width="150" height="20" alt="image" src="https://github.com/user-attachments/assets/00843e16-242c-4d79-80aa-bca652ec68d2" /> 
