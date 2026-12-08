@@ -60,4 +60,8 @@ Might add some stuff when I have time D:
 
 </div>
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&cover_image=true&theme=novatorem&show_offline=true&background_color=27232e&interchange=true&profanity=false&hide_remaster=false&bar_color=5d5561&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&redirect=true)
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=5d5561&bar_color_cover=false" alt="spotify-github-profile" />
+  </a>
+</p>
