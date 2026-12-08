@@ -16,7 +16,7 @@ Might add some stuff when I have time D:
   <details>
 <summary>🅻🅸🅽🅺🆂</summary>
 
-[ｓｔｒａｗ](https://string-theory.straw.page) <br>☀︎<br>  [ａｔａ](https://fishingforafishthatdoesntexist.atabook.org) <br>𖥔<br> [ｐｒｏｎｏｕｎｓ](https://pronouns.cc/@LaffyTaffy-0)
+[ｓｔｒａｗ](https://string-theory.straw.page) <br>☀︎<br>  [ａｔａ](https://fishingforafishthatdoesntexist.atabook.org) <br>𖥔<br> [ｐｒｏｎｏｕｎｓ](https://pronouns.cc/@LaffyTaffy-0) <br>✶<br> [ｃｏｌｏｒ ｍｙ ｔｒｅｅ](https://decomytree.link/send-message?tree=GXFBBJ7D&l=en)
 
 </details>
 </div>
