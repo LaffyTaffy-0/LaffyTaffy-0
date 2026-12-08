@@ -10,7 +10,7 @@ Might add some stuff when I have time D:
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=2000&color=9AC654B4&center=true&multiline=true&repeat=false&width=435&height=100&lines=Melt+in+the+sun;.+.+.;Melt+in+the+sun)](https://git.io/typing-svg)
 
 <div align="center">
-  <img width="100" height="100" alt="Spyglass_(item)_JE3_BE1" src="https://github.com/user-attachments/assets/a13b3873-a73f-49a4-b314-510cc5ab927a" />
+<img width="220" height="44" alt="Untitled682_20261208141802" src="https://github.com/user-attachments/assets/52625cbd-6de2-4054-9684-d7aed6344738" />
 </div>
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=10000&color=667473B4&center=true&multiline=true&repeat=false&width=435&height=100&lines=My+amber+venom;Can't+poison+anyone;.+.+.)](https://git.io/typing-svg)
