@@ -57,9 +57,10 @@ Might add some stuff when I have time D:
 </div>
 
 <div align="center">
-  <img width="200" height="100" alt="Untitled668_20261201183537" src="https://github.com/user-attachments/assets/c9aad45a-2cd5-46ac-9181-f383dc108209" /> <br> <img width="107" height="64" alt="tumblr_a62aee58ae35a4df4265f231d7b4aa9c_3f2ab927_250" src="https://github.com/user-attachments/assets/e7713d7e-e9c0-4b76-a898-fbf890140855" />
+<img width="200" height="100" alt="Untitled668_20261208123027" src="https://github.com/user-attachments/assets/815c66de-8431-4257-9321-9808e681cf4d" /> <br> 
+  <img width="107" height="64" alt="tumblr_a62aee58ae35a4df4265f231d7b4aa9c_3f2ab927_250" src="https://github.com/user-attachments/assets/8e6e9611-7c15-4c0a-9e65-86c417abeb69" />
 
 </div>
 
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&cover_image=false&theme=novatorem&show_offline=false&background_color=3d214f&interchange=true&profanity=true&hide_remaster=false&bar_color=831fad&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&redirect=true)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&cover_image=true&theme=novatorem&show_offline=true&background_color=27232e&interchange=true&profanity=false&hide_remaster=false&bar_color=5d5561&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&redirect=true)
