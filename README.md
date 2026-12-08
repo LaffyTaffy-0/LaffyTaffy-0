@@ -21,8 +21,7 @@ Might add some stuff when I have time D:
   <img src="https://komarev.com/ghpvc/?username=LaffyTaffy-0&base=0&label=Pancakes%20failed%20to%20flip&color=757F82" alt="Petals fallen">
 </div>
 
-<div align="right">
-  <img width="150" height="20" alt="image" src="https://github.com/user-attachments/assets/796102de-f826-4493-b922-7de3fb3d2329" />
+<div align="right"><img width="150" height="20" alt="ezgif-3c918f5c0c30103f" src="https://github.com/user-attachments/assets/e4bccc6c-b93d-4261-9ebb-49b788d322e3" />
 </div>
 
 <div align="center">
@@ -40,8 +39,7 @@ Might add some stuff when I have time D:
   <img width="150" height="20" alt="image" src="https://github.com/user-attachments/assets/00843e16-242c-4d79-80aa-bca652ec68d2" /> 
 </div>
 
-<div align="right">
-  <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/d778b504-9583-4fd2-b057-c79651e5a4e5" />
+<div align="right"><img width="99" height="56" alt="ezgif-3724742b5f34936e" src="https://github.com/user-attachments/assets/51d46e60-66f1-4906-a31e-96cc702d6a0a" />
 </div>
 
 <div align="center">
@@ -61,6 +59,5 @@ Might add some stuff when I have time D:
   <img width="107" height="64" alt="tumblr_a62aee58ae35a4df4265f231d7b4aa9c_3f2ab927_250" src="https://github.com/user-attachments/assets/8e6e9611-7c15-4c0a-9e65-86c417abeb69" />
 
 </div>
-
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&cover_image=true&theme=novatorem&show_offline=true&background_color=27232e&interchange=true&profanity=false&hide_remaster=false&bar_color=5d5561&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31r6yzv2igujxbhggjvgdu5yqrzu&redirect=true)
